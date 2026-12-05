@@ -1,8 +1,9 @@
 #### ⛏ Wʜᴀᴛ ɪ ᴀᴍ ᴅᴏɪɴɢ:
 
-- ✍ Mastering Full-Stack Web3 in the SI Agent Era: Solana, EVM, & Bitcoin Dev.
-- 🌱 Shipped battle-tested projects on Solana's high-speed ecosystem, EVM's modular chains, and Bitcoin's Ordinals/Layer-2 innovations—riding the wave of cross-chain interoperability and restaking primitives.
-- 💼 Now pioneering autonomous SI agents on Solana and EVM for intent-driven DeFi & on-chain automation, while crafting tokenized marketplaces, on-ramp raffles, and auction tools—leveraging privacy-focused ZK proofs, RWA tokenization, and sustainable PoS shifts to build the next-gen decentralized economy.
+- ✍ Building Quantum-Resistant Blockchains in the SI Agent Era: Post-Quantum Cryptography, Protocol Engineering, and Solana, EVM & Bitcoin Dev.
+- 🌱 Quantum researcher and protocol-level engineer who has shipped battle-tested projects across Solana's high-speed ecosystem, EVM's modular chains, and Bitcoin's Ordinals and Layer-2s, with a focus on cross-chain interoperability and restaking primitives.
+- 🔐 Hardening chains for the post-quantum future by putting NIST PQC standards (ML-DSA/Dilithium, SLH-DSA/SPHINCS+, Falcon) and hash-based signatures into consensus, wallets, and account abstraction, and by designing migration paths before Shor's algorithm breaks ECDSA
+- 💼 Now pioneering quantum-safe autonomous SI agents on Solana and EVM for intent-driven DeFi and on-chain automation. I'm also building tokenized marketplaces, on-ramp raffles, and auction tools that use ZK proofs, RWA tokenization, and sustainable PoS to secure the next-gen decentralized economy.
 
 <!--
 #### ⌨ Pʀᴏɢʀᴀᴍᴍɪɴɢ Lᴀɴɢᴜᴀɢᴇꜱ:
